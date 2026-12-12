@@ -1,0 +1,900 @@
+{
+  "id": "d8c3348e-59be-4632-9bd9-003eaa74f353",
+  "creeLe": "2026-12-12T14:30:46.218Z",
+  "reponses": {
+    "age": 9,
+    "niveau": "textes_courts",
+    "univers": "Aventure : une île pleine de passages secrets",
+    "peurs": "Les araignées, se retrouver seule dans le noir",
+    "enfants": [
+      {
+        "prenom": "Nina",
+        "apparence": "Cheveux roux mi-longs, bandana bleu, sac à dos trop grand",
+        "caractere": "Téméraire, bavarde, collectionne les cailloux"
+      },
+      {
+        "prenom": "Malo",
+        "apparence": "Petit frère de 6 ans, cheveux roux en bataille, bottes jaunes",
+        "caractere": "Prudent, pose mille questions, a toujours faim"
+      }
+    ]
+  },
+  "statut": "attente_reponse",
+  "etape": "",
+  "versionUnivers": 1,
+  "ajouts": [
+    {
+      "type": "objet",
+      "nom": "Le coffre violet",
+      "description": "Un gros coffre dans le phare, marqué « Pour venir me chercher ». Il saute et fait POUET.",
+      "lettre": 1
+    },
+    {
+      "type": "objet",
+      "nom": "Le galet « Lanterne »",
+      "description": "Le caillou bavard que Nina a ramassé sur la plage et qui a dit « Lanterne ».",
+      "lettre": 1
+    },
+    {
+      "type": "objet",
+      "nom": "La trompette à spaghettis",
+      "description": "Trompette dorée trouvée dans le coffre violet, qui sent la sauce tomate. Elle fait pousser des spaghettis : des tas quand on souffle fort, un seul très gros quand on souffle doucement. Nina la possède.",
+      "lettre": 2
+    },
+    {
+      "type": "objet",
+      "nom": "L'étiquette de Mamie",
+      "description": "Mot attaché à la trompette, écrit par Mamie Lanterne : « Soufflez devant une porte. Puis suivez les nouilles. »",
+      "lettre": 2
+    },
+    {
+      "type": "lieu",
+      "nom": "La petite porte ronde",
+      "description": "Porte du village des Portes Perdues qui ouvre sur un passage descendant sous l'île.",
+      "lettre": 2
+    }
+  ],
+  "lettres": [
+    {
+      "numero": 1,
+      "contenu": {
+        "titre": "Le caillou qui dit un mot",
+        "accroche": "GLOUP ! L'île tourne, et un caillou se met à parler.",
+        "blocs": [
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "GLOUP ! Toute l'île tourne d'un coup. Nina et Malo roulent sur les galets."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "J'ai une idée ! On s'accroche à mon sac !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Trop tard. Le sac énorme roule aussi, avec Nina dessous. Un petit crabe rouge vole dans les airs. Il porte une passoire sur la tête. PLOC ! Il tombe dans la botte jaune de Malo."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Oh ! Un crabe dans ma botte ! Il sent la soupe. Est-ce que ça se mange ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "« Jamais ! crie le crabe. Je suis le Capitaine Bigorneau ! Hissez les chaussettes ! » Nina ramasse un galet. Elle le serre fort dans sa main. Le galet devient tout chaud. Il ouvre une petite bouche et dit : « Lanterne ! »"
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Malo, écoute ! Mon caillou parle ! Il a dit « Lanterne » !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Le crabe montre un grand phare tout éteint. « C'est le phare de Mamie Lanterne, dit-il. Mamie a disparu ! Sans sa lumière, les bateaux ne peuvent pas rentrer. »"
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Alors on va la trouver ! Suivez-moi, vite, au phare !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "La porte du phare n'a ni poignée ni serrure. Nina prend son élan et fonce. BOÏNG ! Elle rebondit sur les fesses. « À l'abordage ! » hurle le Capitaine. Il pince la porte. Sa pince reste coincée."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Moi, j'ai faim. Et toi, la porte, tu as faim ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "La porte fait un gros bruit de ventre. GROUIIIK ! Elle s'ouvre d'un seul coup. Le crabe fait trois galipettes."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Bravo Malo ! Ta question a ouvert la porte ! Trop fort !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Dedans, de la mousse dorée brille partout. Sur la table, il y a des biscuits. Au milieu, on voit un gros coffre violet. Dessus, c'est écrit : « Pour venir me chercher. » Soudain, le coffre saute sur place."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Mais pourquoi il bouge, le coffre ? Il a faim ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "POUET ! fait le coffre. Le Capitaine replonge dans la botte. Nina pose les deux mains sur le couvercle. Elle soulève tout doucement…"
+          }
+        ],
+        "illustrations": [
+          {
+            "apres_bloc": 2,
+            "scene_en": "Wide shot on a sunny pebble beach on a tilting round island: a 9-year-old red-haired girl with a blue bandana lies tumbled under her hugely oversized brown backpack, while a small red crab wearing a dented metal colander flies through the air toward the yellow rain boot of a surprised 6-year-old boy with messy red hair and a green striped sweater. Funny, lively, full of movement. No text."
+          },
+          {
+            "apres_bloc": 12,
+            "scene_en": "Inside a round lighthouse glowing with golden moss: a big purple wooden chest hops off the floor in the middle of the room. A red-haired girl with a blue bandana reaches toward it, curious and brave; a small red-haired boy in yellow boots stares wide-eyed; a small red crab with a colander hat hides behind him. A plate of cookies on a table. Warm, mysterious and cheerful. No text."
+          }
+        ],
+        "activite": {
+          "titre": "Le phare Grand-Œil",
+          "lien_histoire": "C'est le phare de Mamie Lanterne, là où le coffre violet fait POUET. Baisse le pont-levis pour faire entrer Nina, Malo et le Capitaine."
+        },
+        "question": {
+          "theme": "objet",
+          "texte": "Quel drôle d'objet Nina trouve-t-elle dans le coffre violet ?"
+        },
+        "resume": "Un GLOUP fait tourner l'île, et Nina et Malo rencontrent le Capitaine Bigorneau, tombé dans la botte de Malo. Un galet réchauffé par Nina dit « Lanterne ». Le phare Grand-Œil est éteint, Mamie Lanterne a disparu et les bateaux ne peuvent pas rentrer. Malo ouvre la porte du phare en lui demandant si elle a faim. À l'intérieur, il y a de la mousse dorée, des biscuits et un coffre violet marqué « Pour venir me chercher ». Le coffre saute et fait POUET, et Nina est en train de l'ouvrir.",
+        "ajouts": [
+          {
+            "type": "objet",
+            "nom": "Le coffre violet",
+            "description": "Un gros coffre dans le phare, marqué « Pour venir me chercher ». Il saute et fait POUET."
+          },
+          {
+            "type": "objet",
+            "nom": "Le galet « Lanterne »",
+            "description": "Le caillou bavard que Nina a ramassé sur la plage et qui a dit « Lanterne »."
+          }
+        ],
+        "tenues": []
+      },
+      "images": [
+        "lettre-1-v1-scene-1.jpg",
+        "lettre-1-v1-scene-2.jpg"
+      ],
+      "versions": [
+        {
+          "numero": 1,
+          "contenu": {
+            "titre": "Le caillou qui dit un mot",
+            "accroche": "GLOUP ! L'île tourne, et un caillou se met à parler.",
+            "blocs": [
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "GLOUP ! Toute l'île tourne d'un coup. Nina et Malo roulent sur les galets."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "J'ai une idée ! On s'accroche à mon sac !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Trop tard. Le sac énorme roule aussi, avec Nina dessous. Un petit crabe rouge vole dans les airs. Il porte une passoire sur la tête. PLOC ! Il tombe dans la botte jaune de Malo."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Oh ! Un crabe dans ma botte ! Il sent la soupe. Est-ce que ça se mange ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "« Jamais ! crie le crabe. Je suis le Capitaine Bigorneau ! Hissez les chaussettes ! » Nina ramasse un galet. Elle le serre fort dans sa main. Le galet devient tout chaud. Il ouvre une petite bouche et dit : « Lanterne ! »"
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Malo, écoute ! Mon caillou parle ! Il a dit « Lanterne » !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Le crabe montre un grand phare tout éteint. « C'est le phare de Mamie Lanterne, dit-il. Mamie a disparu ! Sans sa lumière, les bateaux ne peuvent pas rentrer. »"
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Alors on va la trouver ! Suivez-moi, vite, au phare !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "La porte du phare n'a ni poignée ni serrure. Nina prend son élan et fonce. BOÏNG ! Elle rebondit sur les fesses. « À l'abordage ! » hurle le Capitaine. Il pince la porte. Sa pince reste coincée."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Moi, j'ai faim. Et toi, la porte, tu as faim ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "La porte fait un gros bruit de ventre. GROUIIIK ! Elle s'ouvre d'un seul coup. Le crabe fait trois galipettes."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Bravo Malo ! Ta question a ouvert la porte ! Trop fort !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Dedans, de la mousse dorée brille partout. Sur la table, il y a des biscuits. Au milieu, on voit un gros coffre violet. Dessus, c'est écrit : « Pour venir me chercher. » Soudain, le coffre saute sur place."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Mais pourquoi il bouge, le coffre ? Il a faim ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "POUET ! fait le coffre. Le Capitaine replonge dans la botte. Nina pose les deux mains sur le couvercle. Elle soulève tout doucement…"
+              }
+            ],
+            "illustrations": [
+              {
+                "apres_bloc": 2,
+                "scene_en": "Wide shot on a sunny pebble beach on a tilting round island: a 9-year-old red-haired girl with a blue bandana lies tumbled under her hugely oversized brown backpack, while a small red crab wearing a dented metal colander flies through the air toward the yellow rain boot of a surprised 6-year-old boy with messy red hair and a green striped sweater. Funny, lively, full of movement. No text."
+              },
+              {
+                "apres_bloc": 12,
+                "scene_en": "Inside a round lighthouse glowing with golden moss: a big purple wooden chest hops off the floor in the middle of the room. A red-haired girl with a blue bandana reaches toward it, curious and brave; a small red-haired boy in yellow boots stares wide-eyed; a small red crab with a colander hat hides behind him. A plate of cookies on a table. Warm, mysterious and cheerful. No text."
+              }
+            ],
+            "activite": {
+              "titre": "Le phare Grand-Œil",
+              "lien_histoire": "C'est le phare de Mamie Lanterne, là où le coffre violet fait POUET. Baisse le pont-levis pour faire entrer Nina, Malo et le Capitaine."
+            },
+            "question": {
+              "theme": "objet",
+              "texte": "Quel drôle d'objet Nina trouve-t-elle dans le coffre violet ?"
+            },
+            "resume": "Un GLOUP fait tourner l'île, et Nina et Malo rencontrent le Capitaine Bigorneau, tombé dans la botte de Malo. Un galet réchauffé par Nina dit « Lanterne ». Le phare Grand-Œil est éteint, Mamie Lanterne a disparu et les bateaux ne peuvent pas rentrer. Malo ouvre la porte du phare en lui demandant si elle a faim. À l'intérieur, il y a de la mousse dorée, des biscuits et un coffre violet marqué « Pour venir me chercher ». Le coffre saute et fait POUET, et Nina est en train de l'ouvrir.",
+            "ajouts": [
+              {
+                "type": "objet",
+                "nom": "Le coffre violet",
+                "description": "Un gros coffre dans le phare, marqué « Pour venir me chercher ». Il saute et fait POUET."
+              },
+              {
+                "type": "objet",
+                "nom": "Le galet « Lanterne »",
+                "description": "Le caillou bavard que Nina a ramassé sur la plage et qui a dit « Lanterne »."
+              }
+            ],
+            "tenues": []
+          },
+          "relecture": {
+            "juge": "Gemini (gemini-3.8-flash)",
+            "notes": [
+              {
+                "id": "envie",
+                "label": "Envie de lire la suite",
+                "max": 25,
+                "points": 22.5,
+                "commentaire": "L'entrée directe avec « GLOUP ! » et le suspense du coffre qui fait « POUET ! » donnent immédiatement envie de connaître la suite."
+              },
+              {
+                "id": "reponse",
+                "label": "La réponse de l'enfant change l'histoire",
+                "max": 15,
+                "points": 13.5,
+                "commentaire": "Pour une première lettre sans choix préalable, le jalon du caillou disant « Lanterne » et les caractéristiques des personnages sont parfaitement respectés dès la première ligne."
+              },
+              {
+                "id": "coherence",
+                "label": "Cohérence avec l'univers et les lettres passées",
+                "max": 15,
+                "points": 15,
+                "commentaire": "Les règles de la bible sont appliquées avec brio, notamment le caillou réchauffé qui parle et la porte qui s'ouvre grâce à la question naïve de Malo."
+              },
+              {
+                "id": "niveau",
+                "label": "Simple à comprendre",
+                "max": 25,
+                "points": 22.5,
+                "commentaire": "Les phrases sont très courtes, alertes et sans aucun mot difficile à décoder pour un lecteur hésitant."
+              },
+              {
+                "id": "age",
+                "label": "Adapté à l'âge",
+                "max": 10,
+                "points": 9,
+                "commentaire": "L'humour absurde du Capitaine Bigorneau dans la botte et de la porte qui a faim convient parfaitement à un enfant de 9 ans."
+              },
+              {
+                "id": "lien",
+                "label": "Question et château liés à l'histoire",
+                "max": 10,
+                "points": 9,
+                "commentaire": "La question finale sur le contenu du coffre rebondit pile sur le dernier geste de Nina, et le phare sert d'ancrage pour l'activité."
+              }
+            ],
+            "score": 92,
+            "remarques": [],
+            "veto": null
+          },
+          "appels": [
+            {
+              "etape": "écriture",
+              "modele": "claude-sonnet-5-5",
+              "dureeMs": 37286,
+              "coutUsd": 0.081846
+            },
+            {
+              "etape": "relecture",
+              "modele": "gemini-3.8-flash",
+              "dureeMs": 10555,
+              "coutUsd": 0.00742875
+            }
+          ]
+        }
+      ],
+      "versionRetenue": 1,
+      "avertissements": [],
+      "appels": [
+        {
+          "etape": "écriture",
+          "modele": "claude-sonnet-5-5",
+          "dureeMs": 37286,
+          "coutUsd": 0.081846
+        },
+        {
+          "etape": "relecture",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 10555,
+          "coutUsd": 0.00742875
+        },
+        {
+          "etape": "illustration 2",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 9406,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "contrôle image 2",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 10794,
+          "coutUsd": 0.0031297499999999997
+        },
+        {
+          "etape": "illustration 1",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 22548,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "contrôle image 1",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 14690,
+          "coutUsd": 0.002562
+        }
+      ],
+      "creeLe": "2026-12-12T14:45:00.953Z",
+      "reponse": "une trompette qui fait pousser des spaghettis"
+    },
+    {
+      "numero": 2,
+      "contenu": {
+        "titre": "La trompette à spaghettis",
+        "accroche": "POUET ! Des spaghettis partout… et quelqu'un les mange !",
+        "blocs": [
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Nina ouvre le coffre en grand. Dedans, il y a une trompette dorée. Elle sent la sauce tomate."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "J'ai une idée ! Je souffle très fort dedans ! Reculez !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "POUEEET ! Des spaghettis sortent de la trompette. Ils poussent, poussent, poussent ! Ils font une grosse moustache au Capitaine Bigorneau. « Au secours ! crie le crabe. Hissez les fourchettes ! »"
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Miam ! Des spaghettis ! Ça, ça se mange ! Encore, Nina !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Nina trouve une étiquette sur la trompette. Elle lit : « Soufflez devant une porte. Puis suivez les nouilles. » « C'est l'écriture de Mamie Lanterne ! » dit le crabe."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Au village, il y a plein de portes ! Vite, on court !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Au village des Portes Perdues, quelle pagaille ! Une porte bleue est coincée dans un arbre. Une porte verte bouche le puits. Nina souffle sur la bleue. SPLATCH ! Les spaghettis s'écrasent dessus. Elle souffle sur la verte. SPLATCH ! Le Capitaine glisse sur la sauce et s'envole."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Ça ne marche pas. La porte est fermée. Il faut l'ouvrir !"
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Une porte s'ouvre avec une question. J'en ai plein !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Malo colle son nez sur une petite porte ronde."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Porte, pourquoi Mamie ne rentre pas chez elle ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "La porte réfléchit. CRIIIC ! Elle s'ouvre. Derrière, un passage descend sous l'île. La mousse dorée brille partout."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Cette fois, je souffle tout doucement. Regardez bien !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Pouet… Un seul spaghetti sort. Il est gros comme une corde. Il file dans le passage, loin, très loin."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "C'est notre piste ! Malo, donne-moi la main. On descend !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Soudain, le spaghetti bouge. Quelqu'un tire à l'autre bout !"
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "C'est Mamie qui tire ? Elle a très faim ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "SLUUURP ! Le Capitaine saute dans la botte jaune. « Mamie ne fait jamais slurp ! » dit-il. Le spaghetti devient de plus en plus court. Quelqu'un monte en le mangeant. SLURP ! SLURP ! Il est presque là…"
+          }
+        ],
+        "illustrations": [
+          {
+            "apres_bloc": 2,
+            "scene_en": "Inside a round lighthouse room glowing with golden moss, a 9-year-old girl with shoulder-length red hair, blue bandana, mustard-yellow t-shirt and huge brown backpack blows a golden trumpet that bursts with endless spaghetti. A small round red crab wearing a dented colander hat has a giant spaghetti moustache and looks panicked. A 6-year-old boy with messy red hair, green striped sweater and yellow rain boots happily slurps a noodle. An open purple chest sits nearby. Wide shot, joyful chaos, no text."
+          },
+          {
+            "apres_bloc": 15,
+            "scene_en": "In a village of round houses, a small round wooden door stands open onto a sloping tunnel lit by bright golden moss. A red-haired girl with a blue bandana and golden trumpet holds hands with a little red-haired boy in yellow rain boots. One thick spaghetti, like a rope, stretches tight from the trumpet down around a bend in the tunnel. The children look surprised and curious. A small red crab with a colander hat peeks nervously. Nothing visible beyond the bend, no text."
+          }
+        ],
+        "activite": {
+          "titre": "La maison à porte ronde",
+          "lien_histoire": "Ce petit château cache la porte ronde qui mène sous l'île. Baisse le pont-levis, pose une vraie question, puis fais descendre Nina et Malo."
+        },
+        "question": {
+          "theme": "amis",
+          "texte": "Qui arrive en mangeant le spaghetti ? Décris sa drôle de tête !"
+        },
+        "resume": "Dans le coffre violet, Nina a trouvé une trompette dorée qui fait pousser des spaghettis, avec une étiquette de Mamie Lanterne : « Soufflez devant une porte. Puis suivez les nouilles. » Au village des Portes Perdues, Malo a ouvert une petite porte ronde en lui demandant pourquoi Mamie ne rentre pas chez elle. Derrière, un passage à mousse dorée descend sous l'île. Nina a soufflé doucement et un gros spaghetti a filé dans le passage comme une piste. Quelqu'un d'inconnu remonte en avalant le spaghetti. Nina, Malo (qui se tiennent la main) et le Capitaine Bigorneau (caché dans la botte de Malo) sont à l'entrée du passage.",
+        "ajouts": [
+          {
+            "type": "objet",
+            "nom": "La trompette à spaghettis",
+            "description": "Trompette dorée trouvée dans le coffre violet, qui sent la sauce tomate. Elle fait pousser des spaghettis : des tas quand on souffle fort, un seul très gros quand on souffle doucement. Nina la possède."
+          },
+          {
+            "type": "objet",
+            "nom": "L'étiquette de Mamie",
+            "description": "Mot attaché à la trompette, écrit par Mamie Lanterne : « Soufflez devant une porte. Puis suivez les nouilles. »"
+          },
+          {
+            "type": "lieu",
+            "nom": "La petite porte ronde",
+            "description": "Porte du village des Portes Perdues qui ouvre sur un passage descendant sous l'île."
+          }
+        ],
+        "tenues": []
+      },
+      "images": [
+        "lettre-2-v1-scene-1.jpg",
+        "lettre-2-v1-scene-2.jpg"
+      ],
+      "versions": [
+        {
+          "numero": 1,
+          "contenu": {
+            "titre": "La trompette à spaghettis",
+            "accroche": "POUET ! Des spaghettis partout… et quelqu'un les mange !",
+            "blocs": [
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Nina ouvre le coffre en grand. Dedans, il y a une trompette dorée. Elle sent la sauce tomate."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "J'ai une idée ! Je souffle très fort dedans ! Reculez !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "POUEEET ! Des spaghettis sortent de la trompette. Ils poussent, poussent, poussent ! Ils font une grosse moustache au Capitaine Bigorneau. « Au secours ! crie le crabe. Hissez les fourchettes ! »"
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Miam ! Des spaghettis ! Ça, ça se mange ! Encore, Nina !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Nina trouve une étiquette sur la trompette. Elle lit : « Soufflez devant une porte. Puis suivez les nouilles. » « C'est l'écriture de Mamie Lanterne ! » dit le crabe."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Au village, il y a plein de portes ! Vite, on court !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Au village des Portes Perdues, quelle pagaille ! Une porte bleue est coincée dans un arbre. Une porte verte bouche le puits. Nina souffle sur la bleue. SPLATCH ! Les spaghettis s'écrasent dessus. Elle souffle sur la verte. SPLATCH ! Le Capitaine glisse sur la sauce et s'envole."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Ça ne marche pas. La porte est fermée. Il faut l'ouvrir !"
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Une porte s'ouvre avec une question. J'en ai plein !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Malo colle son nez sur une petite porte ronde."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Porte, pourquoi Mamie ne rentre pas chez elle ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "La porte réfléchit. CRIIIC ! Elle s'ouvre. Derrière, un passage descend sous l'île. La mousse dorée brille partout."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Cette fois, je souffle tout doucement. Regardez bien !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Pouet… Un seul spaghetti sort. Il est gros comme une corde. Il file dans le passage, loin, très loin."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "C'est notre piste ! Malo, donne-moi la main. On descend !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Soudain, le spaghetti bouge. Quelqu'un tire à l'autre bout !"
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "C'est Mamie qui tire ? Elle a très faim ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "SLUUURP ! Le Capitaine saute dans la botte jaune. « Mamie ne fait jamais slurp ! » dit-il. Le spaghetti devient de plus en plus court. Quelqu'un monte en le mangeant. SLURP ! SLURP ! Il est presque là…"
+              }
+            ],
+            "illustrations": [
+              {
+                "apres_bloc": 2,
+                "scene_en": "Inside a round lighthouse room glowing with golden moss, a 9-year-old girl with shoulder-length red hair, blue bandana, mustard-yellow t-shirt and huge brown backpack blows a golden trumpet that bursts with endless spaghetti. A small round red crab wearing a dented colander hat has a giant spaghetti moustache and looks panicked. A 6-year-old boy with messy red hair, green striped sweater and yellow rain boots happily slurps a noodle. An open purple chest sits nearby. Wide shot, joyful chaos, no text."
+              },
+              {
+                "apres_bloc": 15,
+                "scene_en": "In a village of round houses, a small round wooden door stands open onto a sloping tunnel lit by bright golden moss. A red-haired girl with a blue bandana and golden trumpet holds hands with a little red-haired boy in yellow rain boots. One thick spaghetti, like a rope, stretches tight from the trumpet down around a bend in the tunnel. The children look surprised and curious. A small red crab with a colander hat peeks nervously. Nothing visible beyond the bend, no text."
+              }
+            ],
+            "activite": {
+              "titre": "La maison à porte ronde",
+              "lien_histoire": "Ce petit château cache la porte ronde qui mène sous l'île. Baisse le pont-levis, pose une vraie question, puis fais descendre Nina et Malo."
+            },
+            "question": {
+              "theme": "amis",
+              "texte": "Qui arrive en mangeant le spaghetti ? Décris sa drôle de tête !"
+            },
+            "resume": "Dans le coffre violet, Nina a trouvé une trompette dorée qui fait pousser des spaghettis, avec une étiquette de Mamie Lanterne : « Soufflez devant une porte. Puis suivez les nouilles. » Au village des Portes Perdues, Malo a ouvert une petite porte ronde en lui demandant pourquoi Mamie ne rentre pas chez elle. Derrière, un passage à mousse dorée descend sous l'île. Nina a soufflé doucement et un gros spaghetti a filé dans le passage comme une piste. Quelqu'un d'inconnu remonte en avalant le spaghetti. Nina, Malo (qui se tiennent la main) et le Capitaine Bigorneau (caché dans la botte de Malo) sont à l'entrée du passage.",
+            "ajouts": [
+              {
+                "type": "objet",
+                "nom": "La trompette à spaghettis",
+                "description": "Trompette dorée trouvée dans le coffre violet, qui sent la sauce tomate. Elle fait pousser des spaghettis : des tas quand on souffle fort, un seul très gros quand on souffle doucement. Nina la possède."
+              },
+              {
+                "type": "objet",
+                "nom": "L'étiquette de Mamie",
+                "description": "Mot attaché à la trompette, écrit par Mamie Lanterne : « Soufflez devant une porte. Puis suivez les nouilles. »"
+              },
+              {
+                "type": "lieu",
+                "nom": "La petite porte ronde",
+                "description": "Porte du village des Portes Perdues qui ouvre sur un passage descendant sous l'île."
+              }
+            ],
+            "tenues": []
+          },
+          "relecture": {
+            "juge": "Gemini (gemini-3.8-flash)",
+            "notes": [
+              {
+                "id": "envie",
+                "label": "Envie de lire la suite",
+                "max": 25,
+                "points": 22.5,
+                "commentaire": "L'image du spaghetti qui se fait dévorer dans l'ombre (« Quelqu'un monte en le mangeant. SLURP ! SLURP ! Il est presque là… ») donne immédiatement envie de découvrir qui approche."
+              },
+              {
+                "id": "reponse",
+                "label": "La réponse de l'enfant change l'histoire",
+                "max": 15,
+                "points": 15,
+                "commentaire": "L'idée loufoque de l'enfant est exploitée dès les premières lignes avec beaucoup d'humour (« POUET ! Des spaghettis sortent de la trompette ») et devient le fil conducteur de toute l'exploration."
+              },
+              {
+                "id": "coherence",
+                "label": "Cohérence avec l'univers et les lettres passées",
+                "max": 15,
+                "points": 13.5,
+                "commentaire": "Les règles de la bible sont parfaitement respectées, notamment l'ouverture des portes par une question (« Porte, pourquoi Mamie ne rentre pas chez elle ? ») et le fait d'avancer à deux sous terre."
+              },
+              {
+                "id": "niveau",
+                "label": "Simple à comprendre",
+                "max": 25,
+                "points": 22.5,
+                "commentaire": "Le récit est limpide et dynamique, composé de phrases courtes et de vocabulaire familier (« C'est notre piste ! Malo, donne-moi la main. On descend ! »)."
+              },
+              {
+                "id": "age",
+                "label": "Adapté à l'âge",
+                "max": 10,
+                "points": 9,
+                "commentaire": "L'humour burlesque des nouilles et la petite dose de mystère (« Hissez les fourchettes ! ») sont parfaitement calibrés pour un enfant de 9 ans."
+              },
+              {
+                "id": "lien",
+                "label": "Question et château liés à l'histoire",
+                "max": 10,
+                "points": 9,
+                "commentaire": "La question finale (« Qui arrive en mangeant le spaghetti ? ») découle directement de la dernière réplique et sollicite l'imaginaire sans enfermer l'enfant."
+              }
+            ],
+            "score": 92,
+            "remarques": [],
+            "veto": null
+          },
+          "appels": [
+            {
+              "etape": "écriture",
+              "modele": "claude-sonnet-5-5",
+              "dureeMs": 42780,
+              "coutUsd": 0.08044319999999999
+            },
+            {
+              "etape": "relecture",
+              "modele": "gemini-3.8-flash",
+              "dureeMs": 12496,
+              "coutUsd": 0.008595
+            }
+          ]
+        }
+      ],
+      "versionRetenue": 1,
+      "avertissements": [],
+      "appels": [
+        {
+          "etape": "écriture",
+          "modele": "claude-sonnet-5-5",
+          "dureeMs": 42780,
+          "coutUsd": 0.08044319999999999
+        },
+        {
+          "etape": "relecture",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 12496,
+          "coutUsd": 0.008595
+        },
+        {
+          "etape": "illustration 1",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 10637,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "illustration 2",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 10809,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "contrôle image 2",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 10416,
+          "coutUsd": 0.00303525
+        },
+        {
+          "etape": "contrôle image 1",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 11447,
+          "coutUsd": 0.00332475
+        }
+      ],
+      "creeLe": "2026-12-12T14:46:18.578Z"
+    }
+  ],
+  "appels": [
+    {
+      "etape": "univers",
+      "modele": "claude-sonnet-5-5",
+      "dureeMs": 21515,
+      "coutUsd": 0.041326
+    },
+    {
+      "etape": "image de référence",
+      "modele": "gemini-nano-banana-3",
+      "dureeMs": 15009,
+      "coutUsd": 0.034
+    }
+  ],
+  "univers": {
+    "titre": "Nina et l'île qui se retourne",
+    "resume": "Nina et son petit frère Malo débarquent sur une île truffée de passages secrets qui changent de place. Le vieux phare qui guide les habitants s'est éteint, et sa gardienne est coincée quelque part sous l'île. Avec des cailloux, des questions et beaucoup de goûters, les deux enfants partent la chercher.",
+    "monde": "L'île de Tourneboule est posée sur la mer comme une énorme crêpe. Sous ses pieds courent des passages secrets, tapissés de mousse dorée qui brille toujours, comme des veilleuses. À chaque marée haute, l'île fait un quart de tour avec un grand GLOUP, et les passages changent de sortie. Les cailloux d'ici sont bavards : quand on les réchauffe dans la main, ils disent un mot, un seul. Les habitants vivent de crêpes, de pêche et de disputes pour savoir où est passée leur porte.",
+    "regles": [
+      "À chaque marée haute, GLOUP : l'île tourne et les passages changent de sortie.",
+      "La mousse dorée éclaire tous les passages, et elle brille encore plus quand on chante.",
+      "Un caillou réchauffé dans la main dit un seul mot, puis il dort jusqu'au lendemain.",
+      "Une porte secrète ne s'ouvre que si on lui pose une vraie question.",
+      "Sous terre, on avance toujours à deux : un passage se ferme devant quelqu'un qui part tout seul."
+    ],
+    "lieux": [
+      {
+        "nom": "La plage des Cailloux Bavards",
+        "description": "Une plage où des milliers de galets marmonnent des mots dès qu'on les ramasse."
+      },
+      {
+        "nom": "Le village des Portes Perdues",
+        "description": "Des maisons rondes dont les portes d'entrée se retrouvent chaque matin chez le voisin."
+      },
+      {
+        "nom": "Le Toboggan aux Échos",
+        "description": "Un long passage en pente, brillant de mousse, où les mots reviennent à l'envers."
+      },
+      {
+        "nom": "Le phare Grand-Œil",
+        "description": "Un phare éteint, fermé par une porte sans serrure ni poignée."
+      },
+      {
+        "nom": "La grotte du Nombril",
+        "description": "Le centre de l'île, une salle dorée où se trouve la grande roue qui la fait tourner."
+      }
+    ],
+    "personnages": [
+      {
+        "nom": "Nina",
+        "role": "Héroïne principale",
+        "est_enfant": true,
+        "caractere": "Téméraire, bavarde, collectionne les cailloux. Elle fonce et parle trop vite, mais son courage et sa collection débloquent les situations.",
+        "facon_de_parler": "Des phrases à toute vitesse, qui commencent souvent par « J'ai une idée ! ».",
+        "apparence": "Cheveux roux mi-longs, bandana bleu, sac à dos trop grand.",
+        "description_visuelle_en": "9-year-old girl, shoulder-length red hair, blue bandana on her head, lively face with freckles, mustard-yellow t-shirt, khaki shorts, sneakers, hugely oversized brown backpack"
+      },
+      {
+        "nom": "Malo",
+        "role": "Petit frère et coéquipier",
+        "est_enfant": true,
+        "caractere": "Prudent, pose mille questions, a toujours faim. Ses questions ouvrent les portes secrètes.",
+        "facon_de_parler": "« Mais pourquoi ? » et « Est-ce que ça se mange ? »",
+        "apparence": "Petit frère de 6 ans, cheveux roux en bataille, bottes jaunes.",
+        "description_visuelle_en": "6-year-old boy, messy tousled red hair, round cheeks, green striped sweater, blue trousers, bright yellow rain boots"
+      },
+      {
+        "nom": "Capitaine Bigorneau",
+        "role": "Crabe guide, le rigolo",
+        "est_enfant": false,
+        "caractere": "Vantard et froussard, il rêve d'être un grand capitaine alors qu'il a le mal de mer.",
+        "facon_de_parler": "Il donne des ordres de marin tout de travers : « Hissez les chaussettes ! »",
+        "apparence": "Un petit crabe rouge coiffé d'une passoire.",
+        "description_visuelle_en": "small round red crab with big expressive eyes, wearing a dented metal colander as a captain's hat, one gold button pinned to his shell"
+      },
+      {
+        "nom": "Mamie Lanterne",
+        "role": "Gardienne du phare, à retrouver",
+        "est_enfant": false,
+        "caractere": "Malicieuse et têtue, elle veut rallumer son phare et n'aime pas demander de l'aide.",
+        "facon_de_parler": "Elle parle en recettes : « Une pincée de patience, et on remue. »",
+        "apparence": "Une vieille dame ronde au chignon blanc et au tablier violet.",
+        "description_visuelle_en": "plump elderly woman, white hair in a high bun, round golden glasses, purple apron with large pockets, carrying a wooden spoon"
+      },
+      {
+        "nom": "Oscar Toutdroit",
+        "role": "Cartographe grognon",
+        "est_enfant": false,
+        "caractere": "Il veut dessiner la carte parfaite et rêve que l'île arrête de tourner.",
+        "facon_de_parler": "Il soupire et compte tout : « Trois cent douzième carte ratée. »",
+        "apparence": "Un grand homme maigre aux doigts tachés d'encre.",
+        "description_visuelle_en": "tall thin man, grey moustache, long teal coat, ink-stained fingers, rolled paper maps sticking out of a leather satchel"
+      }
+    ],
+    "style_graphique_en": "Warm children's storybook illustration, soft gouache textures with clean dark-brown ink outlines, rounded shapes, palette of turquoise, sandy cream, coral red and golden yellow, always bright and cheerful lighting, even underground.",
+    "quete": "Retrouver Mamie Lanterne, coincée quelque part sous l'île, et rallumer le phare avant la Grande Marée pour que les bateaux des pêcheurs puissent rentrer.",
+    "secret": "Oscar a coincé un caillou dans la grande roue pour arrêter l'île et finir sa carte. Depuis, la roue force, un passage s'est refermé sur Mamie Lanterne (bien installée, avec sa mousse dorée et ses biscuits) et le phare n'a plus d'énergie, car c'est la rotation de l'île qui l'allume.",
+    "fin": "Nina reconnaît le caillou coincé grâce à sa collection, et Malo pose à Oscar la question qui le fait avouer : « Pourquoi tu es si triste ? ». Ils libèrent la roue ensemble, Mamie Lanterne sort et le phare se rallume pour les bateaux. Oscar invente une carte qui tourne avec l'île, et Nina offre un caillou de sa collection au phare.",
+    "jalons": [
+      "L'arrivée : GLOUP, le phare est éteint, et un caillou dit à Nina « Lanterne ».",
+      "Au village des Portes Perdues, ils rencontrent Capitaine Bigorneau et apprennent que la gardienne a disparu.",
+      "Premier passage secret : Nina fonce trop vite, et il faut retrouver la sortie à deux.",
+      "La cuisine de Mamie Lanterne livre un indice, et Malo veut goûter à tout.",
+      "Rencontre avec Oscar, qui prête une carte fausse et semble cacher quelque chose.",
+      "Au Toboggan aux Échos, un bruit de cuillère prouve que Mamie Lanterne est sous l'île et va bien.",
+      "Les enfants remarquent que l'île tourne de travers, avec un GLOUP qui hoquette.",
+      "Nina parle trop et répète leur plan à la mauvaise personne : il faut en inventer un nouveau.",
+      "Un message de Mamie Lanterne indique que tout vient du Nombril, et les cailloux aident à s'y rendre.",
+      "Dans la grotte, ils découvrent le caillou coincé et comprennent qu'il vient de la poche d'Oscar.",
+      "Oscar avoue, et tout le monde doit s'unir pour débloquer la roue avant la Grande Marée.",
+      "Mamie Lanterne retrouvée, le phare se rallume, les bateaux rentrent et l'île fête ses héros autour de crêpes."
+    ]
+  },
+  "imageReference": "reference-1.jpg"
+}
