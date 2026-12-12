@@ -1,0 +1,890 @@
+{
+  "id": "d8c3348e-59be-4632-9bd9-00000000000c",
+  "creeLe": "2026-12-12T14:30:46.218Z",
+  "reponses": {
+    "age": 9,
+    "niveau": "textes_courts",
+    "univers": "Aventure : une île pleine de passages secrets",
+    "peurs": "Les araignées, se retrouver seule dans le noir",
+    "enfants": [
+      {
+        "prenom": "Nina",
+        "apparence": "Cheveux roux mi-longs, bandana bleu, sac à dos trop grand",
+        "caractere": "Téméraire, bavarde, collectionne les cailloux"
+      },
+      {
+        "prenom": "Malo",
+        "apparence": "Petit frère de 6 ans, cheveux roux en bataille, bottes jaunes",
+        "caractere": "Prudent, pose mille questions, a toujours faim"
+      }
+    ]
+  },
+  "statut": "attente_reponse",
+  "etape": "",
+  "versionUnivers": 1,
+  "ajouts": [
+    {
+      "type": "objet",
+      "nom": "Le coffre violet",
+      "description": "Un gros coffre dans le phare, marqué « Pour venir me chercher ». Il saute et fait POUET.",
+      "lettre": 1
+    },
+    {
+      "type": "objet",
+      "nom": "Le galet « Lanterne »",
+      "description": "Le caillou bavard que Nina a ramassé sur la plage et qui a dit « Lanterne ».",
+      "lettre": 1
+    },
+    {
+      "type": "personnage",
+      "nom": "Frisquet",
+      "description": "Un parapluie rouge qui parle, a tout le temps froid et éternue. Il vivait dans le coffre violet de Mamie Lanterne.",
+      "lettre": 2
+    },
+    {
+      "type": "lieu",
+      "nom": "La porte qui chante",
+      "description": "Une porte bleue couchée par terre au village des Portes Perdues. Elle chantonne et cache un grand trou à mousse dorée.",
+      "lettre": 2
+    },
+    {
+      "type": "objet",
+      "nom": "La cuillère en bois de Mamie",
+      "description": "Un indice aperçu tout en bas du trou, sous la porte qui chante.",
+      "lettre": 2
+    }
+  ],
+  "lettres": [
+    {
+      "numero": 1,
+      "contenu": {
+        "titre": "Le caillou qui dit un mot",
+        "accroche": "GLOUP ! L'île tourne, et un caillou se met à parler.",
+        "blocs": [
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "GLOUP ! Toute l'île tourne d'un coup. Nina et Malo roulent sur les galets."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "J'ai une idée ! On s'accroche à mon sac !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Trop tard. Le sac énorme roule aussi, avec Nina dessous. Un petit crabe rouge vole dans les airs. Il porte une passoire sur la tête. PLOC ! Il tombe dans la botte jaune de Malo."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Oh ! Un crabe dans ma botte ! Il sent la soupe. Est-ce que ça se mange ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "« Jamais ! crie le crabe. Je suis le Capitaine Bigorneau ! Hissez les chaussettes ! » Nina ramasse un galet. Elle le serre fort dans sa main. Le galet devient tout chaud. Il ouvre une petite bouche et dit : « Lanterne ! »"
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Malo, écoute ! Mon caillou parle ! Il a dit « Lanterne » !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Le crabe montre un grand phare tout éteint. « C'est le phare de Mamie Lanterne, dit-il. Mamie a disparu ! Sans sa lumière, les bateaux ne peuvent pas rentrer. »"
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Alors on va la trouver ! Suivez-moi, vite, au phare !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "La porte du phare n'a ni poignée ni serrure. Nina prend son élan et fonce. BOÏNG ! Elle rebondit sur les fesses. « À l'abordage ! » hurle le Capitaine. Il pince la porte. Sa pince reste coincée."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Moi, j'ai faim. Et toi, la porte, tu as faim ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "La porte fait un gros bruit de ventre. GROUIIIK ! Elle s'ouvre d'un seul coup. Le crabe fait trois galipettes."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Bravo Malo ! Ta question a ouvert la porte ! Trop fort !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Dedans, de la mousse dorée brille partout. Sur la table, il y a des biscuits. Au milieu, on voit un gros coffre violet. Dessus, c'est écrit : « Pour venir me chercher. » Soudain, le coffre saute sur place."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Mais pourquoi il bouge, le coffre ? Il a faim ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "POUET ! fait le coffre. Le Capitaine replonge dans la botte. Nina pose les deux mains sur le couvercle. Elle soulève tout doucement…"
+          }
+        ],
+        "illustrations": [
+          {
+            "apres_bloc": 2,
+            "scene_en": "Wide shot on a sunny pebble beach on a tilting round island: a 9-year-old red-haired girl with a blue bandana lies tumbled under her hugely oversized brown backpack, while a small red crab wearing a dented metal colander flies through the air toward the yellow rain boot of a surprised 6-year-old boy with messy red hair and a green striped sweater. Funny, lively, full of movement. No text."
+          },
+          {
+            "apres_bloc": 12,
+            "scene_en": "Inside a round lighthouse glowing with golden moss: a big purple wooden chest hops off the floor in the middle of the room. A red-haired girl with a blue bandana reaches toward it, curious and brave; a small red-haired boy in yellow boots stares wide-eyed; a small red crab with a colander hat hides behind him. A plate of cookies on a table. Warm, mysterious and cheerful. No text."
+          }
+        ],
+        "activite": {
+          "titre": "Le phare Grand-Œil",
+          "lien_histoire": "C'est le phare de Mamie Lanterne, là où le coffre violet fait POUET. Baisse le pont-levis pour faire entrer Nina, Malo et le Capitaine."
+        },
+        "question": {
+          "theme": "objet",
+          "texte": "Quel drôle d'objet Nina trouve-t-elle dans le coffre violet ?"
+        },
+        "resume": "Un GLOUP fait tourner l'île, et Nina et Malo rencontrent le Capitaine Bigorneau, tombé dans la botte de Malo. Un galet réchauffé par Nina dit « Lanterne ». Le phare Grand-Œil est éteint, Mamie Lanterne a disparu et les bateaux ne peuvent pas rentrer. Malo ouvre la porte du phare en lui demandant si elle a faim. À l'intérieur, il y a de la mousse dorée, des biscuits et un coffre violet marqué « Pour venir me chercher ». Le coffre saute et fait POUET, et Nina est en train de l'ouvrir.",
+        "ajouts": [
+          {
+            "type": "objet",
+            "nom": "Le coffre violet",
+            "description": "Un gros coffre dans le phare, marqué « Pour venir me chercher ». Il saute et fait POUET."
+          },
+          {
+            "type": "objet",
+            "nom": "Le galet « Lanterne »",
+            "description": "Le caillou bavard que Nina a ramassé sur la plage et qui a dit « Lanterne »."
+          }
+        ],
+        "tenues": []
+      },
+      "images": [
+        "lettre-1-v1-scene-1.jpg",
+        "lettre-1-v1-scene-2.jpg"
+      ],
+      "versions": [
+        {
+          "numero": 1,
+          "contenu": {
+            "titre": "Le caillou qui dit un mot",
+            "accroche": "GLOUP ! L'île tourne, et un caillou se met à parler.",
+            "blocs": [
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "GLOUP ! Toute l'île tourne d'un coup. Nina et Malo roulent sur les galets."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "J'ai une idée ! On s'accroche à mon sac !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Trop tard. Le sac énorme roule aussi, avec Nina dessous. Un petit crabe rouge vole dans les airs. Il porte une passoire sur la tête. PLOC ! Il tombe dans la botte jaune de Malo."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Oh ! Un crabe dans ma botte ! Il sent la soupe. Est-ce que ça se mange ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "« Jamais ! crie le crabe. Je suis le Capitaine Bigorneau ! Hissez les chaussettes ! » Nina ramasse un galet. Elle le serre fort dans sa main. Le galet devient tout chaud. Il ouvre une petite bouche et dit : « Lanterne ! »"
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Malo, écoute ! Mon caillou parle ! Il a dit « Lanterne » !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Le crabe montre un grand phare tout éteint. « C'est le phare de Mamie Lanterne, dit-il. Mamie a disparu ! Sans sa lumière, les bateaux ne peuvent pas rentrer. »"
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Alors on va la trouver ! Suivez-moi, vite, au phare !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "La porte du phare n'a ni poignée ni serrure. Nina prend son élan et fonce. BOÏNG ! Elle rebondit sur les fesses. « À l'abordage ! » hurle le Capitaine. Il pince la porte. Sa pince reste coincée."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Moi, j'ai faim. Et toi, la porte, tu as faim ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "La porte fait un gros bruit de ventre. GROUIIIK ! Elle s'ouvre d'un seul coup. Le crabe fait trois galipettes."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Bravo Malo ! Ta question a ouvert la porte ! Trop fort !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Dedans, de la mousse dorée brille partout. Sur la table, il y a des biscuits. Au milieu, on voit un gros coffre violet. Dessus, c'est écrit : « Pour venir me chercher. » Soudain, le coffre saute sur place."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Mais pourquoi il bouge, le coffre ? Il a faim ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "POUET ! fait le coffre. Le Capitaine replonge dans la botte. Nina pose les deux mains sur le couvercle. Elle soulève tout doucement…"
+              }
+            ],
+            "illustrations": [
+              {
+                "apres_bloc": 2,
+                "scene_en": "Wide shot on a sunny pebble beach on a tilting round island: a 9-year-old red-haired girl with a blue bandana lies tumbled under her hugely oversized brown backpack, while a small red crab wearing a dented metal colander flies through the air toward the yellow rain boot of a surprised 6-year-old boy with messy red hair and a green striped sweater. Funny, lively, full of movement. No text."
+              },
+              {
+                "apres_bloc": 12,
+                "scene_en": "Inside a round lighthouse glowing with golden moss: a big purple wooden chest hops off the floor in the middle of the room. A red-haired girl with a blue bandana reaches toward it, curious and brave; a small red-haired boy in yellow boots stares wide-eyed; a small red crab with a colander hat hides behind him. A plate of cookies on a table. Warm, mysterious and cheerful. No text."
+              }
+            ],
+            "activite": {
+              "titre": "Le phare Grand-Œil",
+              "lien_histoire": "C'est le phare de Mamie Lanterne, là où le coffre violet fait POUET. Baisse le pont-levis pour faire entrer Nina, Malo et le Capitaine."
+            },
+            "question": {
+              "theme": "objet",
+              "texte": "Quel drôle d'objet Nina trouve-t-elle dans le coffre violet ?"
+            },
+            "resume": "Un GLOUP fait tourner l'île, et Nina et Malo rencontrent le Capitaine Bigorneau, tombé dans la botte de Malo. Un galet réchauffé par Nina dit « Lanterne ». Le phare Grand-Œil est éteint, Mamie Lanterne a disparu et les bateaux ne peuvent pas rentrer. Malo ouvre la porte du phare en lui demandant si elle a faim. À l'intérieur, il y a de la mousse dorée, des biscuits et un coffre violet marqué « Pour venir me chercher ». Le coffre saute et fait POUET, et Nina est en train de l'ouvrir.",
+            "ajouts": [
+              {
+                "type": "objet",
+                "nom": "Le coffre violet",
+                "description": "Un gros coffre dans le phare, marqué « Pour venir me chercher ». Il saute et fait POUET."
+              },
+              {
+                "type": "objet",
+                "nom": "Le galet « Lanterne »",
+                "description": "Le caillou bavard que Nina a ramassé sur la plage et qui a dit « Lanterne »."
+              }
+            ],
+            "tenues": []
+          },
+          "relecture": {
+            "juge": "Gemini (gemini-3.8-flash)",
+            "notes": [
+              {
+                "id": "envie",
+                "label": "Envie de lire la suite",
+                "max": 25,
+                "points": 22.5,
+                "commentaire": "L'entrée directe avec « GLOUP ! » et le suspense du coffre qui fait « POUET ! » donnent immédiatement envie de connaître la suite."
+              },
+              {
+                "id": "reponse",
+                "label": "La réponse de l'enfant change l'histoire",
+                "max": 15,
+                "points": 13.5,
+                "commentaire": "Pour une première lettre sans choix préalable, le jalon du caillou disant « Lanterne » et les caractéristiques des personnages sont parfaitement respectés dès la première ligne."
+              },
+              {
+                "id": "coherence",
+                "label": "Cohérence avec l'univers et les lettres passées",
+                "max": 15,
+                "points": 15,
+                "commentaire": "Les règles de la bible sont appliquées avec brio, notamment le caillou réchauffé qui parle et la porte qui s'ouvre grâce à la question naïve de Malo."
+              },
+              {
+                "id": "niveau",
+                "label": "Simple à comprendre",
+                "max": 25,
+                "points": 22.5,
+                "commentaire": "Les phrases sont très courtes, alertes et sans aucun mot difficile à décoder pour un lecteur hésitant."
+              },
+              {
+                "id": "age",
+                "label": "Adapté à l'âge",
+                "max": 10,
+                "points": 9,
+                "commentaire": "L'humour absurde du Capitaine Bigorneau dans la botte et de la porte qui a faim convient parfaitement à un enfant de 9 ans."
+              },
+              {
+                "id": "lien",
+                "label": "Question et château liés à l'histoire",
+                "max": 10,
+                "points": 9,
+                "commentaire": "La question finale sur le contenu du coffre rebondit pile sur le dernier geste de Nina, et le phare sert d'ancrage pour l'activité."
+              }
+            ],
+            "score": 92,
+            "remarques": [],
+            "veto": null
+          },
+          "appels": [
+            {
+              "etape": "écriture",
+              "modele": "claude-sonnet-5-5",
+              "dureeMs": 37286,
+              "coutUsd": 0.081846
+            },
+            {
+              "etape": "relecture",
+              "modele": "gemini-3.8-flash",
+              "dureeMs": 10555,
+              "coutUsd": 0.00742875
+            }
+          ]
+        }
+      ],
+      "versionRetenue": 1,
+      "avertissements": [],
+      "appels": [
+        {
+          "etape": "écriture",
+          "modele": "claude-sonnet-5-5",
+          "dureeMs": 37286,
+          "coutUsd": 0.081846
+        },
+        {
+          "etape": "relecture",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 10555,
+          "coutUsd": 0.00742875
+        },
+        {
+          "etape": "illustration 2",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 9406,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "contrôle image 2",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 10794,
+          "coutUsd": 0.0031297499999999997
+        },
+        {
+          "etape": "illustration 1",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 22548,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "contrôle image 1",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 14690,
+          "coutUsd": 0.002562
+        }
+      ],
+      "creeLe": "2026-12-12T14:45:00.953Z",
+      "reponse": "un parapluie qui parle et qui a tout le temps froid"
+    },
+    {
+      "numero": 2,
+      "contenu": {
+        "titre": "Le parapluie qui grelotte",
+        "accroche": "Dans le coffre, quelqu'un claque des dents !",
+        "blocs": [
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Nina soulève le couvercle. Dans le coffre, il y a un parapluie rouge. Il tremble de partout. « Brrr ! Fermez la porte ! Je gèle ! » dit-il. Il s'appelle Frisquet, et le bout de son nez est bleu."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Un parapluie qui parle ! Est-ce que ça se mange ?"
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "J'ai une idée ! Il connaît sûrement Mamie. Parapluie, elle est où ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "« Mamie est partie par la… la… ATCHOUM ! » Frisquet s'ouvre d'un coup. Les biscuits volent partout. Il a trop froid pour finir sa phrase. « Hissez les chaussettes ! » crie le Capitaine Bigorneau. Nina enfile vite ses chaussettes sur le parapluie."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Voilà un bonnet et une écharpe ! Ça va mieux ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "« Non ! Ça sent les pieds ! » hurle Frisquet. Il file dehors, et le vent le soulève. Nina attrape le manche. Malo attrape le sac de Nina. Le Capitaine pince les fesses de Malo."
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Mais pourquoi on vole ? J'ai pas fini mon goûter !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "PATATRAS ! Ils tombent au village des Portes Perdues. Ici, les portes changent de maison chaque matin. Frisquet grelotte si fort qu'il fait des petits bonds."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "J'ai une idée ! Mon sac est énorme. Ça fera un super lit !"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Nina glisse Frisquet tout au fond. Malo ajoute trois biscuits, pour plus tard. Le Capitaine ajoute sa passoire. Ça ne sert à rien. « Aaah, bien chaud… dit Frisquet. Mamie est partie par la porte qui chante. » Justement, une porte bleue est couchée par terre. Elle chantonne : « La, la, lère ! »"
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Dis, la porte, est-ce que tu as vu Mamie ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "CLAC ! La porte s'ouvre. Dessous, il y a un grand trou plein de mousse dorée. Il n'y a pas d'escalier."
+          },
+          {
+            "type": "replique",
+            "personnage": "Nina",
+            "texte": "Regarde, tout en bas ! La cuillère de Mamie !"
+          },
+          {
+            "type": "replique",
+            "personnage": "Malo",
+            "texte": "Mais c'est très haut ! Comment on va descendre ?"
+          },
+          {
+            "type": "recit",
+            "personnage": "",
+            "texte": "Dans le sac, quelque chose remue. Frisquet sort la tête. Il est tout rouge et il fume. « Les enfants, dit-il, quand j'ai VRAIMENT chaud… je sais faire un truc. »"
+          }
+        ],
+        "illustrations": [
+          {
+            "apres_bloc": 2,
+            "scene_en": "Inside a lighthouse glowing with golden moss, a big purple chest is wide open. A shivering talking red umbrella with a little face and a blue nose pops out of it. A freckled red-haired girl with a blue bandana and a huge brown backpack leans in, amazed. A small messy-haired boy in a green striped sweater and yellow rain boots stares with his mouth open. A small red crab wearing a metal colander as a hat peeks out of one boot. Close, funny framing, no text."
+          },
+          {
+            "apres_bloc": 6,
+            "scene_en": "Above a village of round houses by the sea, a red umbrella with a grumpy face, wearing two socks, flies in the wind. A freckled red-haired girl with a blue bandana, barefoot in her sneakers, clings to its handle. A small red-haired boy in a green striped sweater and yellow rain boots hangs from her huge brown backpack. A small red crab with a metal colander hat pinches the seat of the boy's blue trousers. Wide dynamic view, joyful and comic, no text."
+          }
+        ],
+        "activite": {
+          "titre": "Le château chaud de Frisquet",
+          "lien_histoire": "Ce château est la maison de Frisquet, pour qu'il n'ait plus froid. Glisse un petit parapluie en papier dedans et baisse le pont-levis."
+        },
+        "question": {
+          "theme": "pouvoir",
+          "texte": "Quand Frisquet a vraiment très chaud, quel pouvoir magique a-t-il ?"
+        },
+        "resume": "Dans le coffre violet, Nina trouve Frisquet, un parapluie rouge qui parle et a toujours froid ; il sait par où Mamie Lanterne est partie. Nina lui met ses chaussettes, puis le vent les emporte tous au village des Portes Perdues. Réchauffé dans le sac de Nina, Frisquet révèle que Mamie est partie par la porte qui chante. Malo l'ouvre avec une question : dessous, un grand trou à mousse dorée, sans escalier, avec la cuillère en bois de Mamie tout en bas. Frisquet, enfin très chaud, annonce qu'il sait « faire un truc ». Nina, Malo, Frisquet et le Capitaine Bigorneau sont au bord du trou.",
+        "ajouts": [
+          {
+            "type": "personnage",
+            "nom": "Frisquet",
+            "description": "Un parapluie rouge qui parle, a tout le temps froid et éternue. Il vivait dans le coffre violet de Mamie Lanterne."
+          },
+          {
+            "type": "lieu",
+            "nom": "La porte qui chante",
+            "description": "Une porte bleue couchée par terre au village des Portes Perdues. Elle chantonne et cache un grand trou à mousse dorée."
+          },
+          {
+            "type": "objet",
+            "nom": "La cuillère en bois de Mamie",
+            "description": "Un indice aperçu tout en bas du trou, sous la porte qui chante."
+          }
+        ],
+        "tenues": [
+          {
+            "personnage": "Nina",
+            "description_en": "no socks (she put them on the umbrella), bare ankles in her sneakers"
+          }
+        ]
+      },
+      "images": [
+        "lettre-2-v1-scene-1b.jpg",
+        "lettre-2-v1-scene-2.jpg"
+      ],
+      "versions": [
+        {
+          "numero": 1,
+          "contenu": {
+            "titre": "Le parapluie qui grelotte",
+            "accroche": "Dans le coffre, quelqu'un claque des dents !",
+            "blocs": [
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Nina soulève le couvercle. Dans le coffre, il y a un parapluie rouge. Il tremble de partout. « Brrr ! Fermez la porte ! Je gèle ! » dit-il. Il s'appelle Frisquet, et le bout de son nez est bleu."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Un parapluie qui parle ! Est-ce que ça se mange ?"
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "J'ai une idée ! Il connaît sûrement Mamie. Parapluie, elle est où ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "« Mamie est partie par la… la… ATCHOUM ! » Frisquet s'ouvre d'un coup. Les biscuits volent partout. Il a trop froid pour finir sa phrase. « Hissez les chaussettes ! » crie le Capitaine Bigorneau. Nina enfile vite ses chaussettes sur le parapluie."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Voilà un bonnet et une écharpe ! Ça va mieux ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "« Non ! Ça sent les pieds ! » hurle Frisquet. Il file dehors, et le vent le soulève. Nina attrape le manche. Malo attrape le sac de Nina. Le Capitaine pince les fesses de Malo."
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Mais pourquoi on vole ? J'ai pas fini mon goûter !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "PATATRAS ! Ils tombent au village des Portes Perdues. Ici, les portes changent de maison chaque matin. Frisquet grelotte si fort qu'il fait des petits bonds."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "J'ai une idée ! Mon sac est énorme. Ça fera un super lit !"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Nina glisse Frisquet tout au fond. Malo ajoute trois biscuits, pour plus tard. Le Capitaine ajoute sa passoire. Ça ne sert à rien. « Aaah, bien chaud… dit Frisquet. Mamie est partie par la porte qui chante. » Justement, une porte bleue est couchée par terre. Elle chantonne : « La, la, lère ! »"
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Dis, la porte, est-ce que tu as vu Mamie ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "CLAC ! La porte s'ouvre. Dessous, il y a un grand trou plein de mousse dorée. Il n'y a pas d'escalier."
+              },
+              {
+                "type": "replique",
+                "personnage": "Nina",
+                "texte": "Regarde, tout en bas ! La cuillère de Mamie !"
+              },
+              {
+                "type": "replique",
+                "personnage": "Malo",
+                "texte": "Mais c'est très haut ! Comment on va descendre ?"
+              },
+              {
+                "type": "recit",
+                "personnage": "",
+                "texte": "Dans le sac, quelque chose remue. Frisquet sort la tête. Il est tout rouge et il fume. « Les enfants, dit-il, quand j'ai VRAIMENT chaud… je sais faire un truc. »"
+              }
+            ],
+            "illustrations": [
+              {
+                "apres_bloc": 2,
+                "scene_en": "Inside a lighthouse glowing with golden moss, a big purple chest is wide open. A shivering talking red umbrella with a little face and a blue nose pops out of it. A freckled red-haired girl with a blue bandana and a huge brown backpack leans in, amazed. A small messy-haired boy in a green striped sweater and yellow rain boots stares with his mouth open. A small red crab wearing a metal colander as a hat peeks out of one boot. Close, funny framing, no text."
+              },
+              {
+                "apres_bloc": 6,
+                "scene_en": "Above a village of round houses by the sea, a red umbrella with a grumpy face, wearing two socks, flies in the wind. A freckled red-haired girl with a blue bandana, barefoot in her sneakers, clings to its handle. A small red-haired boy in a green striped sweater and yellow rain boots hangs from her huge brown backpack. A small red crab with a metal colander hat pinches the seat of the boy's blue trousers. Wide dynamic view, joyful and comic, no text."
+              }
+            ],
+            "activite": {
+              "titre": "Le château chaud de Frisquet",
+              "lien_histoire": "Ce château est la maison de Frisquet, pour qu'il n'ait plus froid. Glisse un petit parapluie en papier dedans et baisse le pont-levis."
+            },
+            "question": {
+              "theme": "pouvoir",
+              "texte": "Quand Frisquet a vraiment très chaud, quel pouvoir magique a-t-il ?"
+            },
+            "resume": "Dans le coffre violet, Nina trouve Frisquet, un parapluie rouge qui parle et a toujours froid ; il sait par où Mamie Lanterne est partie. Nina lui met ses chaussettes, puis le vent les emporte tous au village des Portes Perdues. Réchauffé dans le sac de Nina, Frisquet révèle que Mamie est partie par la porte qui chante. Malo l'ouvre avec une question : dessous, un grand trou à mousse dorée, sans escalier, avec la cuillère en bois de Mamie tout en bas. Frisquet, enfin très chaud, annonce qu'il sait « faire un truc ». Nina, Malo, Frisquet et le Capitaine Bigorneau sont au bord du trou.",
+            "ajouts": [
+              {
+                "type": "personnage",
+                "nom": "Frisquet",
+                "description": "Un parapluie rouge qui parle, a tout le temps froid et éternue. Il vivait dans le coffre violet de Mamie Lanterne."
+              },
+              {
+                "type": "lieu",
+                "nom": "La porte qui chante",
+                "description": "Une porte bleue couchée par terre au village des Portes Perdues. Elle chantonne et cache un grand trou à mousse dorée."
+              },
+              {
+                "type": "objet",
+                "nom": "La cuillère en bois de Mamie",
+                "description": "Un indice aperçu tout en bas du trou, sous la porte qui chante."
+              }
+            ],
+            "tenues": [
+              {
+                "personnage": "Nina",
+                "description_en": "no socks (she put them on the umbrella), bare ankles in her sneakers"
+              }
+            ]
+          },
+          "relecture": {
+            "juge": "Gemini (gemini-3.8-flash)",
+            "notes": [
+              {
+                "id": "envie",
+                "label": "Envie de lire la suite",
+                "max": 25,
+                "points": 21.3,
+                "commentaire": "Le décollage imprévu accroché au parapluie et le mystère final (« quand j'ai VRAIMENT chaud… je sais faire un truc ») créent un excellent dynamisme comique et une vraie curiosité."
+              },
+              {
+                "id": "reponse",
+                "label": "La réponse de l'enfant change l'histoire",
+                "max": 15,
+                "points": 14.3,
+                "commentaire": "L'idée du lecteur est intégrée mot pour mot dès les premières lignes avec « un parapluie rouge. Il tremble de partout. « Brrr ! Fermez la porte ! Je gèle ! » dit-il », et ce personnage guide toute l'action."
+              },
+              {
+                "id": "coherence",
+                "label": "Cohérence avec l'univers et les lettres passées",
+                "max": 15,
+                "points": 13.5,
+                "commentaire": "Les règles de l'univers sont parfaitement tenues, notamment quand Malo débloque le passage en interrogeant la porte : « Dis, la porte, est-ce que tu as vu Mamie ? »."
+              },
+              {
+                "id": "niveau",
+                "label": "Simple à comprendre",
+                "max": 25,
+                "points": 22.5,
+                "commentaire": "La syntaxe est vive et limpide, avec des propositions courtes et un lexique direct comme « Nina glisse Frisquet tout au fond »."
+              },
+              {
+                "id": "age",
+                "label": "Adapté à l'âge",
+                "max": 10,
+                "points": 8.5,
+                "commentaire": "L'humour visuel loufoque (« Le Capitaine pince les fesses de Malo ») et l'énergie conviennent parfaitement à un enfant de 9 ans qui hésite à lire."
+              },
+              {
+                "id": "lien",
+                "label": "Question et château liés à l'histoire",
+                "max": 10,
+                "points": 9,
+                "commentaire": "La question sur le pouvoir secret découle directement de la réplique finale du parapluie, et le château est bien transformé en refuge chauffé pour Frisquet."
+              }
+            ],
+            "score": 89,
+            "remarques": [
+              "Pour rendre la chute dans le trou encore plus palpitante, précise dès la réplique de Nina que le fond est très profond avant de mentionner la cuillère."
+            ],
+            "veto": null
+          },
+          "appels": [
+            {
+              "etape": "écriture",
+              "modele": "claude-sonnet-5-5",
+              "dureeMs": 43753,
+              "coutUsd": 0.0819272
+            },
+            {
+              "etape": "relecture",
+              "modele": "gemini-3.8-flash",
+              "dureeMs": 10704,
+              "coutUsd": 0.0081075
+            }
+          ]
+        }
+      ],
+      "versionRetenue": 1,
+      "avertissements": [
+        "Illustration 1 refaite une fois (ressemblance notée 6.8/10)."
+      ],
+      "appels": [
+        {
+          "etape": "écriture",
+          "modele": "claude-sonnet-5-5",
+          "dureeMs": 43753,
+          "coutUsd": 0.0819272
+        },
+        {
+          "etape": "relecture",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 10704,
+          "coutUsd": 0.0081075
+        },
+        {
+          "etape": "illustration 1",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 22831,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "illustration 2",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 25633,
+          "coutUsd": 0.034
+        },
+        {
+          "etape": "contrôle image 1",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 11679,
+          "coutUsd": 0.00308475
+        },
+        {
+          "etape": "contrôle image 2",
+          "modele": "gemini-3.8-flash",
+          "dureeMs": 14963,
+          "coutUsd": 0.00341175
+        },
+        {
+          "etape": "illustration 1, reprise",
+          "modele": "gemini-nano-banana-3",
+          "dureeMs": 21700,
+          "coutUsd": 0.034
+        }
+      ],
+      "creeLe": "2026-12-12T14:46:51.938Z"
+    }
+  ],
+  "appels": [
+    {
+      "etape": "univers",
+      "modele": "claude-sonnet-5-5",
+      "dureeMs": 21515,
+      "coutUsd": 0.041326
+    },
+    {
+      "etape": "image de référence",
+      "modele": "gemini-nano-banana-3",
+      "dureeMs": 15009,
+      "coutUsd": 0.034
+    }
+  ],
+  "univers": {
+    "titre": "Nina et l'île qui se retourne",
+    "resume": "Nina et son petit frère Malo débarquent sur une île truffée de passages secrets qui changent de place. Le vieux phare qui guide les habitants s'est éteint, et sa gardienne est coincée quelque part sous l'île. Avec des cailloux, des questions et beaucoup de goûters, les deux enfants partent la chercher.",
+    "monde": "L'île de Tourneboule est posée sur la mer comme une énorme crêpe. Sous ses pieds courent des passages secrets, tapissés de mousse dorée qui brille toujours, comme des veilleuses. À chaque marée haute, l'île fait un quart de tour avec un grand GLOUP, et les passages changent de sortie. Les cailloux d'ici sont bavards : quand on les réchauffe dans la main, ils disent un mot, un seul. Les habitants vivent de crêpes, de pêche et de disputes pour savoir où est passée leur porte.",
+    "regles": [
+      "À chaque marée haute, GLOUP : l'île tourne et les passages changent de sortie.",
+      "La mousse dorée éclaire tous les passages, et elle brille encore plus quand on chante.",
+      "Un caillou réchauffé dans la main dit un seul mot, puis il dort jusqu'au lendemain.",
+      "Une porte secrète ne s'ouvre que si on lui pose une vraie question.",
+      "Sous terre, on avance toujours à deux : un passage se ferme devant quelqu'un qui part tout seul."
+    ],
+    "lieux": [
+      {
+        "nom": "La plage des Cailloux Bavards",
+        "description": "Une plage où des milliers de galets marmonnent des mots dès qu'on les ramasse."
+      },
+      {
+        "nom": "Le village des Portes Perdues",
+        "description": "Des maisons rondes dont les portes d'entrée se retrouvent chaque matin chez le voisin."
+      },
+      {
+        "nom": "Le Toboggan aux Échos",
+        "description": "Un long passage en pente, brillant de mousse, où les mots reviennent à l'envers."
+      },
+      {
+        "nom": "Le phare Grand-Œil",
+        "description": "Un phare éteint, fermé par une porte sans serrure ni poignée."
+      },
+      {
+        "nom": "La grotte du Nombril",
+        "description": "Le centre de l'île, une salle dorée où se trouve la grande roue qui la fait tourner."
+      }
+    ],
+    "personnages": [
+      {
+        "nom": "Nina",
+        "role": "Héroïne principale",
+        "est_enfant": true,
+        "caractere": "Téméraire, bavarde, collectionne les cailloux. Elle fonce et parle trop vite, mais son courage et sa collection débloquent les situations.",
+        "facon_de_parler": "Des phrases à toute vitesse, qui commencent souvent par « J'ai une idée ! ».",
+        "apparence": "Cheveux roux mi-longs, bandana bleu, sac à dos trop grand.",
+        "description_visuelle_en": "9-year-old girl, shoulder-length red hair, blue bandana on her head, lively face with freckles, mustard-yellow t-shirt, khaki shorts, sneakers, hugely oversized brown backpack"
+      },
+      {
+        "nom": "Malo",
+        "role": "Petit frère et coéquipier",
+        "est_enfant": true,
+        "caractere": "Prudent, pose mille questions, a toujours faim. Ses questions ouvrent les portes secrètes.",
+        "facon_de_parler": "« Mais pourquoi ? » et « Est-ce que ça se mange ? »",
+        "apparence": "Petit frère de 6 ans, cheveux roux en bataille, bottes jaunes.",
+        "description_visuelle_en": "6-year-old boy, messy tousled red hair, round cheeks, green striped sweater, blue trousers, bright yellow rain boots"
+      },
+      {
+        "nom": "Capitaine Bigorneau",
+        "role": "Crabe guide, le rigolo",
+        "est_enfant": false,
+        "caractere": "Vantard et froussard, il rêve d'être un grand capitaine alors qu'il a le mal de mer.",
+        "facon_de_parler": "Il donne des ordres de marin tout de travers : « Hissez les chaussettes ! »",
+        "apparence": "Un petit crabe rouge coiffé d'une passoire.",
+        "description_visuelle_en": "small round red crab with big expressive eyes, wearing a dented metal colander as a captain's hat, one gold button pinned to his shell"
+      },
+      {
+        "nom": "Mamie Lanterne",
+        "role": "Gardienne du phare, à retrouver",
+        "est_enfant": false,
+        "caractere": "Malicieuse et têtue, elle veut rallumer son phare et n'aime pas demander de l'aide.",
+        "facon_de_parler": "Elle parle en recettes : « Une pincée de patience, et on remue. »",
+        "apparence": "Une vieille dame ronde au chignon blanc et au tablier violet.",
+        "description_visuelle_en": "plump elderly woman, white hair in a high bun, round golden glasses, purple apron with large pockets, carrying a wooden spoon"
+      },
+      {
+        "nom": "Oscar Toutdroit",
+        "role": "Cartographe grognon",
+        "est_enfant": false,
+        "caractere": "Il veut dessiner la carte parfaite et rêve que l'île arrête de tourner.",
+        "facon_de_parler": "Il soupire et compte tout : « Trois cent douzième carte ratée. »",
+        "apparence": "Un grand homme maigre aux doigts tachés d'encre.",
+        "description_visuelle_en": "tall thin man, grey moustache, long teal coat, ink-stained fingers, rolled paper maps sticking out of a leather satchel"
+      }
+    ],
+    "style_graphique_en": "Warm children's storybook illustration, soft gouache textures with clean dark-brown ink outlines, rounded shapes, palette of turquoise, sandy cream, coral red and golden yellow, always bright and cheerful lighting, even underground.",
+    "quete": "Retrouver Mamie Lanterne, coincée quelque part sous l'île, et rallumer le phare avant la Grande Marée pour que les bateaux des pêcheurs puissent rentrer.",
+    "secret": "Oscar a coincé un caillou dans la grande roue pour arrêter l'île et finir sa carte. Depuis, la roue force, un passage s'est refermé sur Mamie Lanterne (bien installée, avec sa mousse dorée et ses biscuits) et le phare n'a plus d'énergie, car c'est la rotation de l'île qui l'allume.",
+    "fin": "Nina reconnaît le caillou coincé grâce à sa collection, et Malo pose à Oscar la question qui le fait avouer : « Pourquoi tu es si triste ? ». Ils libèrent la roue ensemble, Mamie Lanterne sort et le phare se rallume pour les bateaux. Oscar invente une carte qui tourne avec l'île, et Nina offre un caillou de sa collection au phare.",
+    "jalons": [
+      "L'arrivée : GLOUP, le phare est éteint, et un caillou dit à Nina « Lanterne ».",
+      "Au village des Portes Perdues, ils rencontrent Capitaine Bigorneau et apprennent que la gardienne a disparu.",
+      "Premier passage secret : Nina fonce trop vite, et il faut retrouver la sortie à deux.",
+      "La cuisine de Mamie Lanterne livre un indice, et Malo veut goûter à tout.",
+      "Rencontre avec Oscar, qui prête une carte fausse et semble cacher quelque chose.",
+      "Au Toboggan aux Échos, un bruit de cuillère prouve que Mamie Lanterne est sous l'île et va bien.",
+      "Les enfants remarquent que l'île tourne de travers, avec un GLOUP qui hoquette.",
+      "Nina parle trop et répète leur plan à la mauvaise personne : il faut en inventer un nouveau.",
+      "Un message de Mamie Lanterne indique que tout vient du Nombril, et les cailloux aident à s'y rendre.",
+      "Dans la grotte, ils découvrent le caillou coincé et comprennent qu'il vient de la poche d'Oscar.",
+      "Oscar avoue, et tout le monde doit s'unir pour débloquer la roue avant la Grande Marée.",
+      "Mamie Lanterne retrouvée, le phare se rallume, les bateaux rentrent et l'île fête ses héros autour de crêpes."
+    ]
+  },
+  "imageReference": "reference-1.jpg"
+}

@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "@fontsource/andika/400.css";
+@import "@fontsource/andika/700.css";
+@import "@fontsource/baloo-2/700.css";
+@import "@fontsource/baloo-2/800.css";
+
+@theme {
+  --color-encre: #1d2b4f;
+  --color-doux: #5a6684;
+  --color-ciel: #e6eef8;
+  --color-ligne: #c9d5e8;
+  --color-rouge: #d13b2e;
+  --color-rouge-fonce: #ad2c21;
+  --color-menthe: #1f7a5c;
+  --color-soleil: #ffd34e;
+  --font-titre: "Baloo 2", sans-serif;
+  --font-texte: "Andika", sans-serif;
+}
+
+body { background: var(--color-ciel); color: var(--color-encre); font-family: var(--font-texte); line-height: 1.55; }
+h1, h2, h3 { font-family: var(--font-titre); line-height: 1.15; text-wrap: balance; }
+:focus-visible { outline: 3px solid var(--color-soleil); outline-offset: 2px; box-shadow: 0 0 0 2px var(--color-encre); }
+
+@layer components {
+  .feuille { @apply rounded-xl border border-ligne bg-white p-6 sm:p-8; }
+  .champ { @apply w-full rounded-lg border border-ligne bg-white px-3 py-2.5 placeholder:text-doux; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center rounded-lg bg-rouge px-5 py-3 font-bold text-white hover:bg-rouge-fonce disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-2 { @apply inline-flex cursor-pointer items-center justify-center rounded-lg border-2 border-encre bg-white px-5 py-2.5 font-bold hover:bg-ciel disabled:cursor-not-allowed disabled:opacity-50; }
+  .lien { @apply cursor-pointer font-bold underline underline-offset-4 hover:text-rouge; }
+  /* Bord d'enveloppe « par avion » */
+  .avion { background: repeating-linear-gradient(115deg, var(--color-rouge) 0 18px, white 18px 30px, var(--color-encre) 30px 48px, white 48px 60px); height: 8px; }
+  .attente span { animation: saut 1.2s infinite ease-in-out; display: inline-block; }
+  .attente span:nth-child(2) { animation-delay: .15s; }
+  .attente span:nth-child(3) { animation-delay: .3s; }
+}
+@keyframes saut { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .attente span { animation: none; } }
